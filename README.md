@@ -1,4 +1,4 @@
-# Branch Board · 分支看板
+# Worktree Status · 工作树状态
 
 查看本地 Git 工作树、分支和改动状态。需要 Git。
 

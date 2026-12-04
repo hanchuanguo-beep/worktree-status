@@ -1,4 +1,4 @@
-"""Branch Board · 分支看板"""
+"""Worktree Status · 工作树状态"""
 
 import argparse
 from pathlib import Path
@@ -44,7 +44,7 @@ def main():
     args = parser.parse_args()
     try:
         entries = list(worktrees(args.directory))
-        print(f'分支看板 · {len(entries)} 个工作树')
+        print(f'工作树状态 · {len(entries)} 个工作树')
         labels = {'clean': '干净', 'changed': '有改动', 'bare': '裸仓库',
                   'prunable': '可清理', 'unavailable': '无法读取'}
         for entry in entries:
