@@ -8,4 +8,4 @@
 python3 branch_board.py /path/to/repo
 ```
 
-独立实现，功能选题参考 [Grove](https://github.com/captainsafia/grove)。
+独立实现。
