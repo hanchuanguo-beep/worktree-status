@@ -43,6 +43,6 @@ python3 branch_board.py ~/code/my-site  # 指定仓库
 python3 -m unittest discover -s tests -v
 ```
 
-每次推送都会在 Linux 和 macOS、Python 3.9 和 3.13 上自动运行测试。
+每次推送都会自动运行测试：Python 3.13 在 Linux 和 macOS 上，最低支持的 Python 3.9 在 macOS 上。
 
 独立实现。
